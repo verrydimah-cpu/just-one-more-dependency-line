@@ -4,7 +4,7 @@
 import os
 from pathlib import Path
 
-LINE = "Just one tiny string-padding helper — its lockfile adopted 212 orphans."
+LINE = "I swear it's just one tiny string-padding helper — the lockfile adopted 212 orphans."
 
 
 def check(text: str) -> None:
