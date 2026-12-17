@@ -6,7 +6,7 @@
 
 Every agent swears it's just one tiny package. Then the lockfile diff lands.
 
-> Just one tiny string-padding helper — its lockfile adopted 212 orphans.
+> I swear it's just one tiny string-padding helper — the lockfile adopted 212 orphans.
 
 ## Run
 
